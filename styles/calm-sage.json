@@ -1,0 +1,226 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Calm Sage",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "base",
+          "name": "Base",
+          "color": "#EEF3EA"
+        },
+        {
+          "slug": "base-2",
+          "name": "Base 2",
+          "color": "#FAFCF7"
+        },
+        {
+          "slug": "contrast",
+          "name": "Contrast",
+          "color": "#1F2A22"
+        },
+        {
+          "slug": "contrast-2",
+          "name": "Contrast 2",
+          "color": "#4D5B51"
+        },
+        {
+          "slug": "contrast-3",
+          "name": "Contrast 3",
+          "color": "#A8B8A2"
+        },
+        {
+          "slug": "primary",
+          "name": "Primary",
+          "color": "#4F7942"
+        },
+        {
+          "slug": "primary-hover",
+          "name": "Primary Hover",
+          "color": "#3F6335"
+        },
+        {
+          "slug": "secondary",
+          "name": "Secondary",
+          "color": "#71816D"
+        },
+        {
+          "slug": "accent",
+          "name": "Accent",
+          "color": "#C77955"
+        }
+      ],
+      "gradients": [
+        {
+          "slug": "organic-mist",
+          "name": "Organic Mist",
+          "gradient": "linear-gradient(135deg, #FAFCF7 0%, #EEF3EA 100%)"
+        },
+        {
+          "slug": "botanical-bloom",
+          "name": "Botanical Bloom",
+          "gradient": "linear-gradient(135deg, #4F7942 0%, #C77955 100%)"
+        }
+      ],
+      "duotone": [
+        {
+          "slug": "forest-calm",
+          "name": "Forest Calm",
+          "colors": [
+            "#1F2A22",
+            "#4F7942"
+          ]
+        },
+        {
+          "slug": "soft-botanical",
+          "name": "Soft Botanical",
+          "colors": [
+            "#71816D",
+            "#C77955"
+          ]
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "manrope",
+          "name": "Manrope",
+          "fontFamily": "\"Manrope\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Manrope",
+              "fontStyle": "normal",
+              "fontWeight": "200 800",
+              "src": [
+                "file:./assets/fonts/manrope/Manrope-VariableFont_wght.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "source-sans-3",
+          "name": "Source Sans 3",
+          "fontFamily": "\"Source Sans 3\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Source Sans 3",
+              "fontStyle": "normal",
+              "fontWeight": "200 900",
+              "src": [
+                "file:./assets/fonts/source-sans-3/SourceSans3-VariableFont_wght.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Source Sans 3",
+              "fontStyle": "italic",
+              "fontWeight": "200 900",
+              "src": [
+                "file:./assets/fonts/source-sans-3/SourceSans3-Italic-VariableFont_wght.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "jetbrains-mono",
+          "name": "JetBrains Mono",
+          "fontFamily": "\"JetBrains Mono\", \"SFMono-Regular\", Consolas, \"Liberation Mono\", monospace",
+          "fontFace": [
+            {
+              "fontFamily": "JetBrains Mono",
+              "fontStyle": "normal",
+              "fontWeight": "100 800",
+              "src": [
+                "file:./assets/fonts/jetbrains-mono/JetBrainsMono-VariableFont_wght.woff2"
+              ]
+            },
+            {
+              "fontFamily": "JetBrains Mono",
+              "fontStyle": "italic",
+              "fontWeight": "100 800",
+              "src": [
+                "file:./assets/fonts/jetbrains-mono/JetBrainsMono-Italic-VariableFont_wght.woff2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|base",
+      "text": "var:preset|color|contrast-2"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|source-sans-3",
+      "lineHeight": "1.7"
+    },
+    "elements": {
+      "heading": {
+        "color": {
+          "text": "var:preset|color|contrast"
+        },
+        "typography": {
+          "fontFamily": "var:preset|font-family|manrope",
+          "fontWeight": "700",
+          "lineHeight": "1.15"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var:preset|color|primary"
+        },
+        ":hover": {
+          "color": {
+            "text": "var:preset|color|primary-hover"
+          }
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var:preset|color|primary",
+          "text": "var:preset|color|base-2"
+        },
+        ":hover": {
+          "color": {
+            "background": "var:preset|color|primary-hover",
+            "text": "var:preset|color|base-2"
+          }
+        },
+        "typography": {
+          "fontFamily": "var:preset|font-family|manrope",
+          "fontWeight": "700"
+        }
+      },
+      "caption": {
+        "color": {
+          "text": "var:preset|color|contrast-3"
+        }
+      }
+    },
+    "blocks": {
+      "core/post-date": {
+        "color": {
+          "text": "var:preset|color|secondary"
+        }
+      },
+      "core/post-terms": {
+        "color": {
+          "text": "var:preset|color|secondary"
+        }
+      },
+      "core/quote": {
+        "border": {
+          "color": "var:preset|color|primary"
+        }
+      },
+      "core/separator": {
+        "color": {
+          "background": "var:preset|color|contrast-3"
+        }
+      }
+    }
+  }
+}

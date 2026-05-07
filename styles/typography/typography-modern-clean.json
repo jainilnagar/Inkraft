@@ -1,0 +1,112 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Modern Clean",
+  "slug": "modern-clean",
+  "settings": {
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "manrope",
+          "name": "Manrope",
+          "fontFamily": "\"Manrope\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Manrope",
+              "fontStyle": "normal",
+              "fontWeight": "200 800",
+              "src": [
+                "file:./assets/fonts/manrope/Manrope-VariableFont_wght.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "source-sans-3",
+          "name": "Source Sans 3",
+          "fontFamily": "\"Source Sans 3\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Source Sans 3",
+              "fontStyle": "normal",
+              "fontWeight": "200 900",
+              "src": [
+                "file:./assets/fonts/source-sans-3/SourceSans3-VariableFont_wght.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Source Sans 3",
+              "fontStyle": "italic",
+              "fontWeight": "200 900",
+              "src": [
+                "file:./assets/fonts/source-sans-3/SourceSans3-Italic-VariableFont_wght.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "jetbrains-mono",
+          "name": "JetBrains Mono",
+          "fontFamily": "\"JetBrains Mono\", \"SFMono-Regular\", Consolas, \"Liberation Mono\", monospace",
+          "fontFace": [
+            {
+              "fontFamily": "JetBrains Mono",
+              "fontStyle": "normal",
+              "fontWeight": "100 800",
+              "src": [
+                "file:./assets/fonts/jetbrains-mono/JetBrainsMono-VariableFont_wght.woff2"
+              ]
+            },
+            {
+              "fontFamily": "JetBrains Mono",
+              "fontStyle": "italic",
+              "fontWeight": "100 800",
+              "src": [
+                "file:./assets/fonts/jetbrains-mono/JetBrainsMono-Italic-VariableFont_wght.woff2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "styles": {
+    "typography": {
+      "fontFamily": "var:preset|font-family|source-sans-3",
+      "lineHeight": "1.7"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|manrope",
+          "fontWeight": "700",
+          "lineHeight": "1.15"
+        }
+      },
+      "button": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|manrope",
+          "fontWeight": "700"
+        }
+      }
+    },
+    "blocks": {
+      "core/navigation": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|manrope",
+          "fontWeight": "600"
+        }
+      },
+      "core/code": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|jetbrains-mono"
+        }
+      },
+      "core/preformatted": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|jetbrains-mono"
+        }
+      }
+    }
+  }
+}

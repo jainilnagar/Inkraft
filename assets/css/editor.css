@@ -1,0 +1,22 @@
+/* Editor-specific styles for a closer editing experience. */
+
+.editor-styles-wrapper {
+	background: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--contrast);
+}
+
+.editor-styles-wrapper .wp-block-post-title a {
+	text-decoration: none;
+}
+
+.editor-styles-wrapper .wp-block-post-title a:hover {
+	text-decoration: underline;
+}
+
+.editor-styles-wrapper .wp-block {
+	box-sizing: border-box;
+}
+
+.editor-styles-wrapper .inkraft-card {
+	border: 1px solid color-mix(in srgb, var(--wp--preset--color--contrast) 14%, transparent);
+}

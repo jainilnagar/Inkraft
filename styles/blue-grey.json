@@ -1,0 +1,234 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Blue Grey",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "base",
+          "name": "Base",
+          "color": "#E9EEF3"
+        },
+        {
+          "slug": "base-2",
+          "name": "Base 2",
+          "color": "#FDFEFF"
+        },
+        {
+          "slug": "contrast",
+          "name": "Contrast",
+          "color": "#172033"
+        },
+        {
+          "slug": "contrast-2",
+          "name": "Contrast 2",
+          "color": "#42526B"
+        },
+        {
+          "slug": "contrast-3",
+          "name": "Contrast 3",
+          "color": "#9AA9B8"
+        },
+        {
+          "slug": "primary",
+          "name": "Primary",
+          "color": "#315C85"
+        },
+        {
+          "slug": "primary-hover",
+          "name": "Primary Hover",
+          "color": "#244766"
+        },
+        {
+          "slug": "secondary",
+          "name": "Secondary",
+          "color": "#6B7A8C"
+        },
+        {
+          "slug": "accent",
+          "name": "Accent",
+          "color": "#E26D5A"
+        }
+      ],
+      "gradients": [
+        {
+          "slug": "airy-panel",
+          "name": "Airy Panel",
+          "gradient": "linear-gradient(135deg, #FDFEFF 0%, #E9EEF3 100%)"
+        },
+        {
+          "slug": "coastal-contrast",
+          "name": "Coastal Contrast",
+          "gradient": "linear-gradient(135deg, #315C85 0%, #E26D5A 100%)"
+        }
+      ],
+      "duotone": [
+        {
+          "slug": "deep-blue",
+          "name": "Deep Blue",
+          "colors": [
+            "#172033",
+            "#315C85"
+          ]
+        },
+        {
+          "slug": "muted-coral",
+          "name": "Muted Coral",
+          "colors": [
+            "#6B7A8C",
+            "#E26D5A"
+          ]
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "inter",
+          "name": "Inter",
+          "fontFamily": "\"Inter\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Inter",
+              "fontStyle": "normal",
+              "fontWeight": "100 900",
+              "src": [
+                "file:./assets/fonts/inter/Inter-VariableFont_opsz,wght.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Inter",
+              "fontStyle": "italic",
+              "fontWeight": "100 900",
+              "src": [
+                "file:./assets/fonts/inter/Inter-Italic-VariableFont_opsz,wght.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "playfair-display",
+          "name": "Playfair Display",
+          "fontFamily": "\"Playfair Display\", Georgia, \"Times New Roman\", serif",
+          "fontFace": [
+            {
+              "fontFamily": "Playfair Display",
+              "fontStyle": "normal",
+              "fontWeight": "400 900",
+              "src": [
+                "file:./assets/fonts/playfair-display/PlayfairDisplay-VariableFont_wght.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Playfair Display",
+              "fontStyle": "italic",
+              "fontWeight": "400 900",
+              "src": [
+                "file:./assets/fonts/playfair-display/PlayfairDisplay-Italic-VariableFont_wght.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "jetbrains-mono",
+          "name": "JetBrains Mono",
+          "fontFamily": "\"JetBrains Mono\", \"SFMono-Regular\", Consolas, \"Liberation Mono\", monospace",
+          "fontFace": [
+            {
+              "fontFamily": "JetBrains Mono",
+              "fontStyle": "normal",
+              "fontWeight": "100 800",
+              "src": [
+                "file:./assets/fonts/jetbrains-mono/JetBrainsMono-VariableFont_wght.woff2"
+              ]
+            },
+            {
+              "fontFamily": "JetBrains Mono",
+              "fontStyle": "italic",
+              "fontWeight": "100 800",
+              "src": [
+                "file:./assets/fonts/jetbrains-mono/JetBrainsMono-Italic-VariableFont_wght.woff2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|base",
+      "text": "var:preset|color|contrast-2"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|inter",
+      "lineHeight": "1.75"
+    },
+    "elements": {
+      "heading": {
+        "color": {
+          "text": "var:preset|color|contrast"
+        },
+        "typography": {
+          "fontFamily": "var:preset|font-family|playfair-display",
+          "fontWeight": "700",
+          "lineHeight": "1.15"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var:preset|color|primary"
+        },
+        ":hover": {
+          "color": {
+            "text": "var:preset|color|primary-hover"
+          }
+        },
+        "typography": {
+          "fontFamily": "var:preset|font-family|inter",
+          "fontWeight": "700"
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var:preset|color|primary",
+          "text": "var:preset|color|base-2"
+        },
+        ":hover": {
+          "color": {
+            "background": "var:preset|color|primary-hover",
+            "text": "var:preset|color|base-2"
+          }
+        }
+      },
+      "caption": {
+        "color": {
+          "text": "var:preset|color|contrast-3"
+        }
+      }
+    },
+    "blocks": {
+      "core/post-date": {
+        "color": {
+          "text": "var:preset|color|secondary"
+        }
+      },
+      "core/post-terms": {
+        "color": {
+          "text": "var:preset|color|secondary"
+        }
+      },
+      "core/quote": {
+        "border": {
+          "color": "var:preset|color|primary"
+        }
+      },
+      "core/separator": {
+        "color": {
+          "background": "var:preset|color|contrast-3"
+        }
+      }
+    }
+  }
+}

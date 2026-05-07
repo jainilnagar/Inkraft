@@ -1,0 +1,19 @@
+/* RTL support for Inkraft. */
+
+body {
+	direction: rtl;
+	unicode-bidi: embed;
+}
+
+.skip-link:focus,
+.screen-reader-text:focus {
+	left: auto;
+	right: 1rem;
+}
+
+.inkraft-sidebar-layout,
+.wp-block-navigation__container,
+.wp-block-post-terms,
+.wp-block-search__inside-wrapper {
+	direction: rtl;
+}

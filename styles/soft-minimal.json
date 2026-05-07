@@ -1,0 +1,257 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Soft Minimal",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "base",
+          "name": "Base",
+          "color": "#F1F3F5"
+        },
+        {
+          "slug": "base-2",
+          "name": "Base 2",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "contrast",
+          "name": "Contrast",
+          "color": "#111827"
+        },
+        {
+          "slug": "contrast-2",
+          "name": "Contrast 2",
+          "color": "#334155"
+        },
+        {
+          "slug": "contrast-3",
+          "name": "Contrast 3",
+          "color": "#94A3B8"
+        },
+        {
+          "slug": "primary",
+          "name": "Primary",
+          "color": "#2563EB"
+        },
+        {
+          "slug": "primary-hover",
+          "name": "Primary Hover",
+          "color": "#1D4ED8"
+        },
+        {
+          "slug": "secondary",
+          "name": "Secondary",
+          "color": "#64748B"
+        },
+        {
+          "slug": "accent",
+          "name": "Accent",
+          "color": "#F97316"
+        }
+      ],
+      "gradients": [
+        {
+          "slug": "soft-surface",
+          "name": "Soft Surface",
+          "gradient": "linear-gradient(135deg, #FFFFFF 0%, #F1F3F5 100%)"
+        },
+        {
+          "slug": "bright-pop",
+          "name": "Bright Pop",
+          "gradient": "linear-gradient(135deg, #2563EB 0%, #F97316 100%)"
+        }
+      ],
+      "duotone": [
+        {
+          "slug": "cool-editorial",
+          "name": "Cool Editorial",
+          "colors": [
+            "#111827",
+            "#2563EB"
+          ]
+        },
+        {
+          "slug": "warm-contrast",
+          "name": "Warm Contrast",
+          "colors": [
+            "#64748B",
+            "#F97316"
+          ]
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "inter",
+          "name": "Inter",
+          "fontFamily": "\"Inter\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Inter",
+              "fontStyle": "normal",
+              "fontWeight": "100 900",
+              "src": [
+                "file:./assets/fonts/inter/Inter-VariableFont_opsz,wght.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Inter",
+              "fontStyle": "italic",
+              "fontWeight": "100 900",
+              "src": [
+                "file:./assets/fonts/inter/Inter-Italic-VariableFont_opsz,wght.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "lora",
+          "name": "Lora",
+          "fontFamily": "\"Lora\", Georgia, \"Times New Roman\", serif",
+          "fontFace": [
+            {
+              "fontFamily": "Lora",
+              "fontStyle": "normal",
+              "fontWeight": "400 700",
+              "src": [
+                "file:./assets/fonts/lora/Lora-VariableFont_wght.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Lora",
+              "fontStyle": "italic",
+              "fontWeight": "400 700",
+              "src": [
+                "file:./assets/fonts/lora/Lora-Italic-VariableFont_wght.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "fraunces",
+          "name": "Fraunces",
+          "fontFamily": "\"Fraunces\", Georgia, \"Times New Roman\", serif",
+          "fontFace": [
+            {
+              "fontFamily": "Fraunces",
+              "fontStyle": "normal",
+              "fontWeight": "100 900",
+              "src": [
+                "file:./assets/fonts/fraunces/Fraunces-VariableFont_wght.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Fraunces",
+              "fontStyle": "italic",
+              "fontWeight": "100 900",
+              "src": [
+                "file:./assets/fonts/fraunces/Fraunces-Italic-VariableFont_wght.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "jetbrains-mono",
+          "name": "JetBrains Mono",
+          "fontFamily": "\"JetBrains Mono\", \"SFMono-Regular\", Consolas, \"Liberation Mono\", monospace",
+          "fontFace": [
+            {
+              "fontFamily": "JetBrains Mono",
+              "fontStyle": "normal",
+              "fontWeight": "100 800",
+              "src": [
+                "file:./assets/fonts/jetbrains-mono/JetBrainsMono-VariableFont_wght.woff2"
+              ]
+            },
+            {
+              "fontFamily": "JetBrains Mono",
+              "fontStyle": "italic",
+              "fontWeight": "100 800",
+              "src": [
+                "file:./assets/fonts/jetbrains-mono/JetBrainsMono-Italic-VariableFont_wght.woff2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|base",
+      "text": "var:preset|color|contrast-2"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|lora",
+      "lineHeight": "1.8"
+    },
+    "elements": {
+      "heading": {
+        "color": {
+          "text": "var:preset|color|contrast"
+        },
+        "typography": {
+          "fontFamily": "var:preset|font-family|fraunces",
+          "fontWeight": "700",
+          "lineHeight": "1.15"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var:preset|color|primary"
+        },
+        ":hover": {
+          "color": {
+            "text": "var:preset|color|primary-hover"
+          }
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var:preset|color|primary",
+          "text": "var:preset|color|base-2"
+        },
+        ":hover": {
+          "color": {
+            "background": "var:preset|color|primary-hover",
+            "text": "var:preset|color|base-2"
+          }
+        },
+        "typography": {
+          "fontFamily": "var:preset|font-family|inter",
+          "fontWeight": "700"
+        }
+      },
+      "caption": {
+        "color": {
+          "text": "var:preset|color|contrast-3"
+        }
+      }
+    },
+    "blocks": {
+      "core/post-date": {
+        "color": {
+          "text": "var:preset|color|secondary"
+        }
+      },
+      "core/post-terms": {
+        "color": {
+          "text": "var:preset|color|secondary"
+        }
+      },
+      "core/quote": {
+        "border": {
+          "color": "var:preset|color|primary"
+        }
+      },
+      "core/separator": {
+        "color": {
+          "background": "var:preset|color|contrast-3"
+        }
+      }
+    }
+  }
+}
